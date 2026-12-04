@@ -1,0 +1,14 @@
+{
+  "goal": "Get five audio editors to try the room-tone cleanup beta this week",
+  "keywords": {
+    "room tone": 4,
+    "noise reduction": 3,
+    "audio cleanup": 2
+  },
+  "lookbackDays": 7,
+  "limit": 3,
+  "sources": [
+    { "name": "Hacker News", "url": "https://news.ycombinator.com/rss" },
+    { "name": "Reddit audio engineering", "url": "https://www.reddit.com/r/audioengineering/new/.rss" }
+  ]
+}

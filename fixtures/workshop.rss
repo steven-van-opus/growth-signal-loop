@@ -1,0 +1,22 @@
+<rss version="2.0">
+  <channel>
+    <title>Workshop notes (fictional)</title>
+    <link>https://workshop.example</link>
+    <description>Local sample for Growth Signal Loop</description>
+    <item>
+      <title>A room tone fix for interview editors</title>
+      <link>https://workshop.example/room-tone?utm_source=feed</link>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Where to store spare mic cables</title>
+      <link>https://workshop.example/mic-cables</link>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Comparing room tone and noise reduction on long takes</title>
+      <link>https://workshop.example/old-comparison</link>
+      <pubDate>Fri, 20 Nov 2026 11:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,17 @@
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Field recording forum (fictional)</title>
+  <id>https://forum.example/</id>
+  <updated>2026-12-04T10:00:00Z</updated>
+  <entry>
+    <id>https://forum.example/field-interviews</id>
+    <title>Noise reduction and audio cleanup for field interviews</title>
+    <link href="https://forum.example/field-interviews"/>
+    <updated>2026-12-04T10:00:00Z</updated>
+  </entry>
+  <entry>
+    <id>https://workshop.example/room-tone</id>
+    <title>A room tone fix for interview editors</title>
+    <link href="https://workshop.example/room-tone#comments"/>
+    <updated>2026-12-03T10:00:00Z</updated>
+  </entry>
+</feed>
